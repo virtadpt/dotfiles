@@ -42,3 +42,8 @@ export PATH="$HOME/.local/bin:$PATH"
 # How about some system stats?
 #fastfetch --disable-linewrap
 
+# This is needed for times when I have lots of tmux shells and have to work
+# with systemd a lot.  systemctl relies upon this environment variable to know
+# where to send commands.
+#export XDG_RUNTIME_DIR=/run/user/$UID
+

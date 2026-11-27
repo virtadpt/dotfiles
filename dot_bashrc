@@ -33,7 +33,7 @@ export PATH=$PATH:$GOPATH/bin
 # SSH pubkeys, the API token would go here.
 #export GITHUB_TOKEN=
 
-# This is needed for times when I have lots of Screen shells and have to work
+# This is needed for times when I have lots of tmux shells and have to work
 # with systemd a lot.  systemctl relies upon this environment variable to know
 # where to send commands.
 #export XDG_RUNTIME_DIR=/run/user/$UID
